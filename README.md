@@ -4,7 +4,7 @@
     alt="Tanishq Sakhare - Creative Philosophy"
     width="100%"
   />
-</p>
+</p>   
 
 - 🔭 I’m currently working on: **AI and ML Projects**  
 - 🌱 I’m currently learning: **Data Science and Flask**  
