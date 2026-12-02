@@ -13,7 +13,7 @@
 - ⚡ Fun fact: **I’m ambidextrous**
 
 <h2 align="left">💻 My Favorite Tools and Technologies</h2>
-
+      
 <p align="left">
   <i>Exploring the intersection of software development, computational thinking, data science, and technology-driven innovation.</i>
 </p>
