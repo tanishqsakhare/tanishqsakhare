@@ -3,7 +3,7 @@
     src="assets/tanishq-tech-creative-typing-banner.gif"
     alt="Tanishq Sakhare - Creative Philosophy"
     width="100%"
-  />
+  /> 
 </p>   
 
 - 🔭 I’m currently working on: **AI and ML Projects**  
