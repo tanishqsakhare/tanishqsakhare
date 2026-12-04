@@ -16,7 +16,7 @@
       
 <p align="left">
   <i>Exploring the intersection of software development, computational thinking, data science, and technology-driven innovation.</i>
-</p>
+</p>      
 
 <!-- 01. PROGRAMMING LANGUAGES -->
 ### 💻 Programming Languages
