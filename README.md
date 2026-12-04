@@ -71,21 +71,6 @@
 
 <p align="left">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=tanishqsakhare&show_icons=true&bg_color=1F222E&title_color=FF2E88&text_color=9efcff&theme=radical&hide_border=true"
-    width="58%"
-  />
-  &nbsp;&nbsp;
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanishqsakhare&layout=compact&langs_count=8&bg_color=1F222E&title_color=ff2e88&text_color=9efcff&border_color=ffffff&hide_border=true"
-    width="38%"
-  />
-</p>
-
-
-## 📊 GitHub Insights & Analytics
-
-<p align="left">
-  <img
     src="https://github-stats-extended.vercel.app/api?username=tanishqsakhare&show_icons=true&bg_color=1F222E&title_color=FF2E88&text_color=9EFCFF&theme=radical&hide_border=true"
     width="58%"
   />
