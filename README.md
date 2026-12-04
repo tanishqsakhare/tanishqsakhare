@@ -81,6 +81,22 @@
   />
 </p>
 
+
+## 📊 GitHub Insights & Analytics
+
+<p align="left">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=tanishqsakhare&show_icons=true&bg_color=1F222E&title_color=FF2E88&text_color=9EFCFF&theme=radical&hide_border=true"
+    width="58%"
+  />
+  &nbsp;&nbsp;
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=tanishqsakhare&layout=compact&langs_count=8&bg_color=1F222E&title_color=FF2E88&text_color=9EFCFF&hide_border=true"
+    width="38%"
+  />
+</p>
+
+
 ## 🔥 Contribution Activity
 
 <p align="left">
