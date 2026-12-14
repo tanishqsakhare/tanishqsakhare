@@ -10,7 +10,7 @@
 - 🌱 I’m currently learning: **Data Science and Flask**  
 - 💬 Ask me about: **Python, EDA, and Tech + Creativity careers**  
 - 📫 How to reach me: **tanishqsakhare@gmail.com**  
-- ⚡ Fun fact: **I’m ambidextrous**
+- ⚡ Fun fact: **I’m ambidextrous**  
 
 <h2 align="left">💻 My Favorite Tools and Technologies</h2>
       
