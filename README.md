@@ -7,7 +7,7 @@
 </p>        
 
 - 🔭 I’m currently working on: **AI and ML Projects**  
-- 🌱 I’m currently learning: **Data Science and Flask**  
+- 🌱 I’m currently learning: **Data Science and Flask** 
 - 💬 Ask me about: **Python, EDA, and Tech + Creativity careers**  
 - 📫 How to reach me: **tanishqsakhare@gmail.com**  
 - ⚡ Fun fact: **I’m ambidextrous**  
