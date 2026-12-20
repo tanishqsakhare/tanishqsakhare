@@ -5,7 +5,7 @@
     width="100%"     
   />
 </p>       
-
+ 
 - 🔭 I’m currently working on: **AI and ML Projects**  
 - 🌱 I’m currently learning: **Data Science and Flask** 
 - 💬 Ask me about: **Python, EDA, and Tech + Creativity careers** 
