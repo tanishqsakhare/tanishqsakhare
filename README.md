@@ -2,7 +2,7 @@
   <img
     src="assets/tanishq-tech-creative-typing-banner.gif"
     alt="Tanishq Sakhare - Creative Philosophy"        
-    width="100%"
+    width="100%"     
   /> 
 </p>       
 
